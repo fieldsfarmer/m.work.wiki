@@ -8,4 +8,6 @@ Welcome to the mmodal wiki!
 
 learn ant
 
-[tutorial 1](https://ant.apache.org/manual/tutorial-HelloWorldWithAnt.html)
+[tutorial 1](https://ant.apache.org/manual/tutorial-HelloWorldWithAnt.html) very clear!
+
+[tutorial 2](https://www.tutorialspoint.com/ant/index.htm) soso
