@@ -17,3 +17,5 @@ learn ant
 learn ivy
 
 copy ivy jar into ant lib [ref](http://www.codetab.org/apache-ivy-tutorial/apache-ivy-and-ivyde-installation/), [another ref](http://stackoverflow.com/questions/12677816/ant-target-failing-antlib-or-ivy-issue).
+
+Now I think the best is the [official document](http://ant.apache.org/ivy/history/2.2.0/tutorial.html).
