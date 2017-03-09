@@ -1,0 +1,4 @@
+Suppose you have those files in the directory: `a.1.c, b.1.c, c.1.c`. You want change them into `a.c, b.c, c.c`. Run this in your terminal:
+
+
+```for i in `ls ./ | sed 's:.1.c::'`; do mv $i.1.c $i.c; done```
