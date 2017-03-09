@@ -21,9 +21,4 @@ rm  Client/Capture/Test/ReadSessionLogs/bin/linux-64-MTI-static-release-vi32/icc
 # equally important not to do resolve again, as it has a decent chance to modify the library you just changed
 ant -file build_server_linux.xml linux-64-MTI-static-release-vi32  ReadSessionLogs-linux-64-MTI-static-release-vi32
 
-
-Monika Woszczyna
-Director, Speech Technology Group
-M*Modal
-
 ```
