@@ -26,4 +26,7 @@ If you want to kill the job,
 - if it's running locally, use `kill %1`
 - if it's on hadoop, go to decode.log and find job_xxxxx the number, and use `mapred job -kill job_1483118488418_0350`
 
+Or us
+
+`mapred job -list`
 
