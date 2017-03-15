@@ -1,3 +1,5 @@
+clone the code: `hg clone ssh://scm//opt/hg/main/operations`
+
 ```
 cd CdsRecoModes/
 rm -r download
