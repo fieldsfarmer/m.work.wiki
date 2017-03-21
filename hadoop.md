@@ -1,3 +1,10 @@
+```
+kinit
+klist
+kpasswd
+kdestroy
+```
+
 Hadoop:
 
 `ssh -Y ns.phi.interactivesys.com`
