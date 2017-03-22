@@ -6,3 +6,6 @@ Suppose you have those files in the directory: `a.1.c, b.1.c, c.1.c`. You want c
 ---
 
 ` cut -d\" -f 4 ../special_tests/speakers.json > speakers_id.txt`
+
+8th column to the end, deliminator .
+`less speakers.with.profiles | cut -d\. -f 8-` 
