@@ -11,3 +11,10 @@ Suppose you have those files in the directory: `a.1.c, b.1.c, c.1.c`. You want c
 # 8th column to the end, deliminator .
 less speakers.with.profiles | cut -d\. -f 8- 
 ```
+
+---
+scp copy remote to local
+
+```
+scp vhost5.interactivesys.com:scm/dev/isixcalibur/xcalibur/scripts/util/changeProfileThresh.py ./
+```
