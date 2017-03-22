@@ -22,3 +22,10 @@ rm  Client/Capture/Test/ReadSessionLogs/bin/linux-64-MTI-static-release-vi32/icc
 ant -file build_server_linux.xml linux-64-MTI-static-release-vi32  ReadSessionLogs-linux-64-MTI-static-release-vi32
 
 ```
+
+---
+AMISCM
+
+```
+hg clone ssh://amiscm.interactivesys.com//opt/hg/main/core/isixcalibur 
+```
