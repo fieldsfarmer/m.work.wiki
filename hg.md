@@ -12,3 +12,21 @@ cat .hg/branch
 hg identify --num
 ```
 
+---
+Merge AMI with MM. 
+
+First in ami_isixcalibur, use `thg` to find the corresponding Rev. Right click it and select "Graft to local ..."
+
+Then go to the MM development isixcalibur, do
+```
+# you might need to do hg pull and hg update such that it is now the most recent version
+# also you need to do hg status and thg commit to discard your local changes
+hg pull -r <4311 the new Rev after the graft> ../ami_isixcalibur/
+hg merge
+hg commit -m "nfc: merge"
+hg push
+```
+Some times, there are multiple heads, you might have to do `hg merge -r <4140; the different head>` and 
+`hg heads` to check whether there is only 1 head left.
+
+
