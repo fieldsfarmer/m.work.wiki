@@ -29,4 +29,10 @@ hg push
 Some times, there are multiple heads, you might have to do `hg merge -r <4140; the different head>` and 
 `hg heads` to check whether there is only 1 head left.
 
-
+---
+Another way to merge with better cosmetics
+```
+hg pull -r 4166 ../ami_isixcalibur/
+hg phase --force --secret -r 4179
+hg graft -r xxxx
+```
