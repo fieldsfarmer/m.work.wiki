@@ -1,3 +1,10 @@
+Clone isixcalibur
+
+```
+hg clone ssh://scm.interactivesys.com//opt/hg/main/core/isixcalibur isixcalibur
+```
+
+---
 ```
 remember sure you have devtools cloned and built and your DEVTOOLS env pointing to it
 build xcalibur with the command-line you send me.
