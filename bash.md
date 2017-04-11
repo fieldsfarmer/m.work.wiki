@@ -21,3 +21,6 @@ scp vhost5.interactivesys.com:scm/dev/isixcalibur/xcalibur/scripts/util/changePr
 
 ---
 Check the size `df -h .`
+
+---
+ `chmod -R a+rwx sets`
