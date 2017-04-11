@@ -24,3 +24,10 @@ Check the size `df -h .`
 
 ---
  `chmod -R a+rwx sets`
+
+---
+list all the files in a path pattern:
+
+```
+echo */one_time | xargs -n 1 ls
+```
