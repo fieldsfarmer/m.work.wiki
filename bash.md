@@ -18,3 +18,6 @@ scp copy remote to local
 ```
 scp vhost5.interactivesys.com:scm/dev/isixcalibur/xcalibur/scripts/util/changeProfileThresh.py ./
 ```
+
+---
+Check the size `df -h .`
