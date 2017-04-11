@@ -36,3 +36,9 @@ hg pull -r 4166 ../ami_isixcalibur/
 hg phase --force --secret -r 4179
 hg graft -r xxxx
 ```
+
+---
+hg merge code
+
+in ami, do the graft. Then use `hg status` to get all the changed files. You might need a shell script to do `diff -w` to
+check difference between the changed files and those in isixcalibur. Then in isixcalibur, do `hg pull -r ../ami_isixcalibur`. Using thg, do merge to local.  
