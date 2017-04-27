@@ -1,0 +1,1 @@
+- in dev/isixcalibur, do `hg pull; hg update`
