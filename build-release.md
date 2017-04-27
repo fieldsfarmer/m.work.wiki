@@ -2,7 +2,13 @@
 
 - go to release/isixcalibur, `hg pull` (`hg heads`). `hg pull ../dev/isixcalibur` Then  `thg`. 
 `hg update`. 
-Then `hg branch release-v<new number, 134>`. `hg cat -r <the revision number of last release> cds.version.properties > cds.version.properties`. Then make some change on cds.version.properties. `hg add cds.version.properties`. 
+Then 
+```
+hg branch release-v<new number, 134>
+hg cat -r <the revision number of last release> cds.version.properties > cds.version.properties
+# Then make some change on cds.version.properties. 
+hg add cds.version.properties
+``` 
 
 - (If you forgot to `hg update`, you have to close the branch. `hg commit --close-branch; hg heads; hg update -r 5885 --clean; hg summary; hg update; hg branch release-v134; ...`)
 
