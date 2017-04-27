@@ -42,3 +42,15 @@ hg merge code
 
 in ami, do the graft. Then use `hg status` to get all the changed files. You might need a shell script to do `diff -w` to
 check difference between the changed files and those in isixcalibur. Then in isixcalibur, do `hg pull -r ../ami_isixcalibur`. Using thg, do merge to local.  
+
+
+new method:
+
+firstly, in isixcalibur, do `hg pull; hg update`. Then go to ami, do `hg pull ../isixcalibur (this is supposed to pull from the default branch of isixcalibur instead of its secret heads)`,
+
+Then do the graft in ami, then you get a new change set with revision number A. If you want to change the commit message, do 
+```
+hg commit --amend -m '<new message>'
+``` 
+
+Then in isi, do `hg pull -r A ../ami` to get that change set. Then do `hg pull; hg update`. If there is new update, you have to do merge `hg merge; hg commit -m 'blah; blah;'`. Otherwise check `hg outgoing` then just push
