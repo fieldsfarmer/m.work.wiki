@@ -54,3 +54,5 @@ hg commit --amend -m '<new message>'
 ``` 
 
 Then in isi, do `hg pull -r A ../ami` to get that change set. Then do `hg pull; hg update`. If there is new update, you have to do merge `hg merge; hg commit -m 'blah; blah;'`. Otherwise check `hg outgoing` then just push
+
+(`hg phase --force --secret <revision number>`)
