@@ -10,3 +10,6 @@ sessionLogs/2.16.840.1.113883.3.21.11160.28130.29114.23228447/ \
 -autoPunctInCtm 0 -cloudServers none -hybridMode 0 -addNoise none -noiseVolume 1 -noisePaddingInSecs 0 \
 -checkAudioIds 0 -domain Radiology -extractSessionLogContent 0
 ```
+
+---
+Run some Hadoop commands
