@@ -1,7 +1,7 @@
 Run read session log in decoding
 ```
 export \
-LD_LIBRARY_PATH=/home1/shahid.durrani/scm/Integration/AMCC/download/linux64:/home1/shahid.durrani/scm/Integration/AMCC/download/lib/linux64:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/home1/kevin.wang/scm/dev/AMCC/download/linux64:/home1/kevin.wang/scm/dev/AMCC/download/lib/linux64:$LD_LIBRARY_PATH
 
 /home1/kevin.wang/scm/dev/AMCC/Client/Capture/Test/ReadSessionLogs/bin/linux-64-MTI-static-release-vi32/icc/ReadSessionLogs \
 sessionLogs/2.16.840.1.113883.3.21.11160.28130.29114.23228447/ \
