@@ -4,5 +4,5 @@ sed -e 's:#::g' -e 's:|::g' $i/scoring0317/Hypo1.SpeakerWER.txt | egrep -v -e '\
 
 ---
 ```
-awk -F "\" '\1\ {print $5}'
+awk -F "\" '/1/ {print $5}'
 ```
