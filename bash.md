@@ -26,8 +26,15 @@ Check the size `df -h .`
  `chmod -R a+rwx sets`
 
 ---
+### XARGS
+
 list all the files in a path pattern:
 
 ```
-echo */one_time | xargs -n 1 ls
+echo ./*/one_time | xargs -n 1 ls
+```
+(Here `-n 1` means one output a line )
+ 
+```
+find . -name 'p*' | xargs -I {} mv {} ./somewhere/
 ```
