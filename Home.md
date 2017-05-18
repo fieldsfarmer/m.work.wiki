@@ -1,4 +1,4 @@
-Welcome to the mmodal wiki!
+Welcome to the wiki!
 
 [http://www.linuxask.com/questions/how-to-mirror-a-directory-to-a-remote-server-over-ssh](http://www.linuxask.com/questions/how-to-mirror-a-directory-to-a-remote-server-over-ssh)
 
