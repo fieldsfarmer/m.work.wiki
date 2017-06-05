@@ -5,3 +5,5 @@ Check the value of python-indent-offset. If it is 0, change it `M-x set-variable
 ---
 shift region
 `C-c <`
+
+[ref](https://superuser.com/questions/173765/emacs-how-to-indent-unindent-region-of-python-code-by-4-spaces)
