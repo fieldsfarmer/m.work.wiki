@@ -17,5 +17,5 @@ awk '{if(!count[$1]){count[$1]=1;list[i++]=$1;}else{count[$1]++;}}END{for(j=0;j<
 ### filter words
 Suppose you have a word frequency file like above called `words.frequency` and a `rejects` file which each line contains one word. You want find the frequency of words in `rejects` and print them out.
 ```
-awk '{if(NF==1)seen[$1]=1;else{if(seen[$1])print;}} words.frequency rejects'
+awk '{if(NF==1)seen[$1]=1;else{if(seen[$1]) print;}}' words.frequency rejects
 ```
