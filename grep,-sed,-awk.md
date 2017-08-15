@@ -12,6 +12,10 @@ Suppose you have a `words` file. Each line contains one word. You want to count 
 ```
 awk '{if(!count[$1]){count[$1]=1;list[i++]=$1;}else{count[$1]++;}}END{for(j=0;j<i;j++){word=list[j];printf("%s  %d\n",word,count[word]);}}' words
 ```
+Another way. (Here `tr -s ' ' '\n'` can replace all space with new-line)
+```
+cat words.txt | tr -s ' ' '\n' | sort | uniq -c | sort -r | awk '{ print $2, $1 }'
+```
 
 ---
 ### filter words 1 
