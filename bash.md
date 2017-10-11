@@ -17,6 +17,7 @@ scp copy remote to local
 
 ```
 scp vhost5.interactivesys.com:scm/dev/isixcalibur/xcalibur/scripts/util/changeProfileThresh.py ./
+scp slave112.phi.interactivesys.com:xml_parse/a.xml ./
 ```
 
 ---
